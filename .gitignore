@@ -1,0 +1,9 @@
+data/
+models/*.joblib
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+explore.py
